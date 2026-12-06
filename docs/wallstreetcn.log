@@ -1,0 +1,36 @@
+2026-12-06 09:35:37,122 - INFO - ------------------------------------------------------
+2026-12-06 09:35:37,122 - INFO - 开始: 2026-12-06 09:35:37.122702
+2026-12-06 09:35:37,122 - INFO - 现有条目: 20
+2026-12-06 09:35:37,631 - ERROR - 摘要生成失败: Error code: 404
+2026-12-06 09:35:37,631 - INFO - 使用gemini-2.0-flash生成摘要，文本长度: 122
+2026-12-06 09:35:37,631 - INFO - 添加: [Eurozone Wage Growth Accelerates, But Remains Modest]
+2026-12-06 09:35:37,722 - ERROR - 摘要生成失败: Error code: 404
+2026-12-06 09:35:37,722 - INFO - 使用gemini-2.0-flash生成摘要，文本长度: 106
+2026-12-06 09:35:37,723 - INFO - 添加: [New Home Sales Surged in October]
+2026-12-06 09:35:37,807 - ERROR - 摘要生成失败: Error code: 404
+2026-12-06 09:35:37,807 - INFO - 使用gemini-2.0-flash生成摘要，文本长度: 126
+2026-12-06 09:35:37,807 - INFO - 添加: [U.S. Home Price Growth Held Steady in September]
+2026-12-06 09:35:37,881 - ERROR - 摘要生成失败: Error code: 404
+2026-12-06 09:35:37,882 - INFO - 使用gemini-2.0-flash生成摘要，文本长度: 117
+2026-12-06 09:35:37,882 - INFO - 添加: [India Central Bank’s Jumbo Rate Hike Means It’s Serious About Inflation]
+2026-12-06 09:35:37,960 - ERROR - 摘要生成失败: Error code: 404
+2026-12-06 09:35:37,960 - INFO - 使用gemini-2.0-flash生成摘要，文本长度: 163
+2026-12-06 09:35:37,960 - INFO - 添加: [Treasury’s Bessent, Japan Finance Minister Katayama Discuss Yen Outlook]
+2026-12-06 09:35:38,028 - ERROR - 摘要生成失败: Error code: 404
+2026-12-06 09:35:38,028 - INFO - 使用gemini-2.0-flash生成摘要，文本长度: 139
+2026-12-06 09:35:38,028 - INFO - 添加: [U.S. Services-Sector Activity Expands Again in November]
+2026-12-06 09:35:38,121 - ERROR - 摘要生成失败: Error code: 404
+2026-12-06 09:35:38,121 - INFO - 使用gemini-2.0-flash生成摘要，文本长度: 157
+2026-12-06 09:35:38,121 - INFO - 添加: [Canada Services PMI Weakens in November, Sixth Month Running in Contraction]
+2026-12-06 09:35:38,181 - ERROR - 摘要生成失败: Error code: 404
+2026-12-06 09:35:38,181 - INFO - 使用gemini-2.0-flash生成摘要，文本长度: 238
+2026-12-06 09:35:38,181 - INFO - 添加: [Canada Focused on Finding New Buyers For Its Commodities, Energy Minister Says]
+2026-12-06 09:35:38,270 - ERROR - 摘要生成失败: Error code: 404
+2026-12-06 09:35:38,270 - INFO - 使用gemini-2.0-flash生成摘要，文本长度: 176
+2026-12-06 09:35:38,270 - INFO - 添加: [World Trade Flows Surge as AI Boost Overwhelms Barriers]
+2026-12-06 09:35:38,344 - ERROR - 摘要生成失败: Error code: 404
+2026-12-06 09:35:38,344 - INFO - 使用gemini-2.0-flash生成摘要，文本长度: 92
+2026-12-06 09:35:38,344 - INFO - 添加: [The U.S. said it would propose new tariffs on China and dozens of other countries]
+2026-12-06 09:35:38,344 - INFO - 跳过: [U.S. prepares to raise tariffs on China and other countries]
+2026-12-06 09:35:38,344 - INFO - 添加条目: 10
+2026-12-06 09:35:38,353 - INFO - 完成: 2026-12-06 09:35:38.353012
