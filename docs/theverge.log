@@ -1,0 +1,32 @@
+2026-12-12 21:10:51,777 - INFO - ------------------------------------------------------
+2026-12-12 21:10:51,777 - INFO - 开始: 2026-12-12 21:10:51.777800
+2026-12-12 21:10:51,777 - INFO - 现有条目: 20
+2026-12-12 21:10:52,050 - ERROR - 摘要生成失败: Error code: 404
+2026-12-12 21:10:52,050 - INFO - 使用gemini-2.0-flash生成摘要，文本长度: 612
+2026-12-12 21:10:52,050 - INFO - 添加: [Researchers derailed AI cyberattacks with video games]
+2026-12-12 21:10:52,133 - ERROR - 摘要生成失败: Error code: 404
+2026-12-12 21:10:52,134 - INFO - 使用gemini-2.0-flash生成摘要，文本长度: 3614
+2026-12-12 21:10:52,134 - INFO - 添加: [I tested a bunch of Switch 2 screen protectors, and these are the best]
+2026-12-12 21:10:52,205 - ERROR - 摘要生成失败: Error code: 404
+2026-12-12 21:10:52,205 - INFO - 使用gemini-2.0-flash生成摘要，文本长度: 628
+2026-12-12 21:10:52,205 - INFO - 添加: [OpenAI’s new water and power numbers are missing the big picture]
+2026-12-12 21:10:52,278 - ERROR - 摘要生成失败: Error code: 404
+2026-12-12 21:10:52,278 - INFO - 使用gemini-2.0-flash生成摘要，文本长度: 586
+2026-12-12 21:10:52,278 - INFO - 添加: [Ledger tells Taproot users to move funds]
+2026-12-12 21:10:52,354 - ERROR - 摘要生成失败: Error code: 404
+2026-12-12 21:10:52,354 - INFO - 使用gemini-2.0-flash生成摘要，文本长度: 637
+2026-12-12 21:10:52,354 - INFO - 添加: [Boys Noize on his tech obsessions and investing in yourself]
+2026-12-12 21:10:52,458 - ERROR - 摘要生成失败: Error code: 404
+2026-12-12 21:10:52,459 - INFO - 使用gemini-2.0-flash生成摘要，文本长度: 40803
+2026-12-12 21:10:52,459 - INFO - 添加: [Why the SpaceX-Tesla merger fell apart]
+2026-12-12 21:10:52,525 - ERROR - 摘要生成失败: Error code: 404
+2026-12-12 21:10:52,525 - INFO - 使用gemini-2.0-flash生成摘要，文本长度: 738
+2026-12-12 21:10:52,525 - INFO - 添加: [Teenage Engineering’s KO-Amp is almost a knockout]
+2026-12-12 21:10:52,592 - ERROR - 摘要生成失败: Error code: 404
+2026-12-12 21:10:52,592 - INFO - 使用gemini-2.0-flash生成摘要，文本长度: 488
+2026-12-12 21:10:52,592 - INFO - 添加: [Time to get back into Fortnite]
+2026-12-12 21:10:52,669 - ERROR - 摘要生成失败: Error code: 404
+2026-12-12 21:10:52,670 - INFO - 使用gemini-2.0-flash生成摘要，文本长度: 605
+2026-12-12 21:10:52,670 - INFO - 添加: [AI fan films have none of their low-budget predecessors’ human charm]
+2026-12-12 21:10:52,670 - INFO - 添加条目: 9
+2026-12-12 21:10:52,687 - INFO - 完成: 2026-12-12 21:10:52.687779

@@ -1,0 +1,36 @@
+2026-12-12 21:10:52,694 - INFO - ------------------------------------------------------
+2026-12-12 21:10:52,695 - INFO - 开始: 2026-12-12 21:10:52.695063
+2026-12-12 21:10:52,695 - INFO - 现有条目: 20
+2026-12-12 21:10:52,917 - ERROR - 摘要生成失败: Error code: 404
+2026-12-12 21:10:52,917 - INFO - 使用gemini-2.0-flash生成摘要，文本长度: 83
+2026-12-12 21:10:52,917 - INFO - 添加: [Until inflation is beaten, the Federal Reserve will be a threat to economic growth, writes @greg_ip]
+2026-12-12 21:10:52,983 - ERROR - 摘要生成失败: Error code: 404
+2026-12-12 21:10:52,983 - INFO - 使用gemini-2.0-flash生成摘要，文本长度: 106
+2026-12-12 21:10:52,983 - INFO - 添加: [New Home Sales Surged in October]
+2026-12-12 21:10:53,047 - ERROR - 摘要生成失败: Error code: 404
+2026-12-12 21:10:53,047 - INFO - 使用gemini-2.0-flash生成摘要，文本长度: 126
+2026-12-12 21:10:53,047 - INFO - 添加: [U.S. Home Price Growth Held Steady in September]
+2026-12-12 21:10:53,118 - ERROR - 摘要生成失败: Error code: 404
+2026-12-12 21:10:53,118 - INFO - 使用gemini-2.0-flash生成摘要，文本长度: 109
+2026-12-12 21:10:53,118 - INFO - 添加: [Treasury Yield Curve Flattens as Markets React to Inflation, Fed Hike]
+2026-12-12 21:10:53,187 - ERROR - 摘要生成失败: Error code: 404
+2026-12-12 21:10:53,187 - INFO - 使用gemini-2.0-flash生成摘要，文本长度: 99
+2026-12-12 21:10:53,187 - INFO - 添加: [Kevin Warsh’s press conference this week was his sharpest yet as Fed chairman. Read more in today’s WSJ Economics newsletter:]
+2026-12-12 21:10:53,255 - ERROR - 摘要生成失败: Error code: 404
+2026-12-12 21:10:53,255 - INFO - 使用gemini-2.0-flash生成摘要，文本长度: 166
+2026-12-12 21:10:53,255 - INFO - 添加: [The Fed raised interest rates by a quarter point, ignoring an appeal from Trump to cut rates instead]
+2026-12-12 21:10:53,319 - ERROR - 摘要生成失败: Error code: 404
+2026-12-12 21:10:53,319 - INFO - 使用gemini-2.0-flash生成摘要，文本长度: 191
+2026-12-12 21:10:53,319 - INFO - 添加: [Canada Retail Sales Pull Back After 0.8% Rise in September]
+2026-12-12 21:10:53,383 - ERROR - 摘要生成失败: Error code: 404
+2026-12-12 21:10:53,383 - INFO - 使用gemini-2.0-flash生成摘要，文本长度: 200
+2026-12-12 21:10:53,383 - INFO - 添加: [Consumer Sentiment Climbed in November]
+2026-12-12 21:10:53,457 - ERROR - 摘要生成失败: Error code: 404
+2026-12-12 21:10:53,457 - INFO - 使用gemini-2.0-flash生成摘要，文本长度: 162
+2026-12-12 21:10:53,457 - INFO - 添加: [U.K. Consumer Confidence Picks Up Despite Rising Headwinds]
+2026-12-12 21:10:53,519 - ERROR - 摘要生成失败: Error code: 404
+2026-12-12 21:10:53,519 - INFO - 使用gemini-2.0-flash生成摘要，文本长度: 116
+2026-12-12 21:10:53,519 - INFO - 添加: [Shoppers’ complaints about food prices could soon grow louder, as surging energy costs and supply-chain delays are elevating costs for producers: “The worst is yet to come”]
+2026-12-12 21:10:53,519 - INFO - 跳过: [German Exports Decline as Industrial Momentum Shows Signs of Slowing]
+2026-12-12 21:10:53,519 - INFO - 添加条目: 10
+2026-12-12 21:10:53,526 - INFO - 完成: 2026-12-12 21:10:53.526315
