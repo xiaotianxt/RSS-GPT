@@ -1,0 +1,36 @@
+2026-12-19 13:40:43,860 - INFO - ------------------------------------------------------
+2026-12-19 13:40:43,860 - INFO - 开始: 2026-12-19 13:40:43.860410
+2026-12-19 13:40:43,860 - INFO - 现有条目: 20
+2026-12-19 13:40:44,119 - ERROR - 摘要生成失败: Error code: 404
+2026-12-19 13:40:44,120 - INFO - 使用gemini-2.0-flash生成摘要，文本长度: 110
+2026-12-19 13:40:44,120 - INFO - 添加: [President Trump said that he would “like to” fire Fed governor Lisa Cook, days after a White House committee held a closed-door hearing on mortgage-fraud allegations against her]
+2026-12-19 13:40:44,199 - ERROR - 摘要生成失败: Error code: 404
+2026-12-19 13:40:44,200 - INFO - 使用gemini-2.0-flash生成摘要，文本长度: 162
+2026-12-19 13:40:44,200 - INFO - 添加: [Watch WSJ Brussels Bureau Chief Dan Michaels explain how Trump’s trade policies have created a long-lasting economic rift between the U.S. and its allies]
+2026-12-19 13:40:44,280 - ERROR - 摘要生成失败: Error code: 404
+2026-12-19 13:40:44,280 - INFO - 使用gemini-2.0-flash生成摘要，文本长度: 119
+2026-12-19 13:40:44,280 - INFO - 添加: [The Congressional Budget Office boosted its previous U.S. economic forecasts]
+2026-12-19 13:40:44,352 - ERROR - 摘要生成失败: Error code: 404
+2026-12-19 13:40:44,352 - INFO - 使用gemini-2.0-flash生成摘要，文本长度: 105
+2026-12-19 13:40:44,352 - INFO - 添加: [While the highest mortgage rates in three years are cooling prices nationwide, Chicago and its suburbs are defying the trend]
+2026-12-19 13:40:44,422 - ERROR - 摘要生成失败: Error code: 404
+2026-12-19 13:40:44,422 - INFO - 使用gemini-2.0-flash生成摘要，文本长度: 163
+2026-12-19 13:40:44,422 - INFO - 添加: [U.S. Consumer Mood Recovering From Tough 2026]
+2026-12-19 13:40:44,491 - ERROR - 摘要生成失败: Error code: 404
+2026-12-19 13:40:44,491 - INFO - 使用gemini-2.0-flash生成摘要，文本长度: 136
+2026-12-19 13:40:44,491 - INFO - 添加: [Daily Use of AI For Work Is Limited, OECD Survey Finds]
+2026-12-19 13:40:44,566 - ERROR - 摘要生成失败: Error code: 404
+2026-12-19 13:40:44,567 - INFO - 使用gemini-2.0-flash生成摘要，文本长度: 173
+2026-12-19 13:40:44,567 - INFO - 添加: [German Industrial Production Slumps Ahead of ECB Rate Call]
+2026-12-19 13:40:44,641 - ERROR - 摘要生成失败: Error code: 404
+2026-12-19 13:40:44,641 - INFO - 使用gemini-2.0-flash生成摘要，文本长度: 94
+2026-12-19 13:40:44,641 - INFO - 添加: [Overseas Investments Fall in 2026 as Strategic Sectors Lose Momentum, OECD Says]
+2026-12-19 13:40:44,709 - ERROR - 摘要生成失败: Error code: 404
+2026-12-19 13:40:44,709 - INFO - 使用gemini-2.0-flash生成摘要，文本长度: 142
+2026-12-19 13:40:44,709 - INFO - 添加: [Canada Housing Starts Rise in November but Trend Remains Flat]
+2026-12-19 13:40:44,769 - ERROR - 摘要生成失败: Error code: 404
+2026-12-19 13:40:44,769 - INFO - 使用gemini-2.0-flash生成摘要，文本长度: 146
+2026-12-19 13:40:44,769 - INFO - 添加: [Home sales fell in November to their lowest level in 16 years and their second-lowest since the 1990s, a sign that an already stagnant housing market is weakening further]
+2026-12-19 13:40:44,769 - INFO - 跳过: [New Home Sales Surged in October]
+2026-12-19 13:40:44,769 - INFO - 添加条目: 10
+2026-12-19 13:40:44,776 - INFO - 完成: 2026-12-19 13:40:44.776190
