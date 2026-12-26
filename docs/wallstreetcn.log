@@ -1,0 +1,36 @@
+2026-12-26 10:41:34,747 - INFO - ------------------------------------------------------
+2026-12-26 10:41:34,747 - INFO - 开始: 2026-12-26 10:41:34.747478
+2026-12-26 10:41:34,747 - INFO - 现有条目: 20
+2026-12-26 10:41:35,095 - ERROR - 摘要生成失败: Error code: 404
+2026-12-26 10:41:35,095 - INFO - 使用gemini-2.0-flash生成摘要，文本长度: 173
+2026-12-26 10:41:35,095 - INFO - 添加: [U.S., Europe Falter as Asia Prospers, Business Surveys Show]
+2026-12-26 10:41:35,191 - ERROR - 摘要生成失败: Error code: 404
+2026-12-26 10:41:35,191 - INFO - 使用gemini-2.0-flash生成摘要，文本长度: 91
+2026-12-26 10:41:35,191 - INFO - 添加: [Capital Account: The spirit of cooperation that drove the first Group of 20 summit in 2008 has since disintegrated]
+2026-12-26 10:41:35,266 - ERROR - 摘要生成失败: Error code: 404
+2026-12-26 10:41:35,266 - INFO - 使用gemini-2.0-flash生成摘要，文本长度: 67
+2026-12-26 10:41:35,266 - INFO - 添加: [What Americans need to know about today’s brutal housing market]
+2026-12-26 10:41:35,342 - ERROR - 摘要生成失败: Error code: 404
+2026-12-26 10:41:35,342 - INFO - 使用gemini-2.0-flash生成摘要，文本长度: 177
+2026-12-26 10:41:35,342 - INFO - 添加: [U.S. Housing Starts Fall More Than Expected]
+2026-12-26 10:41:35,416 - ERROR - 摘要生成失败: Error code: 404
+2026-12-26 10:41:35,416 - INFO - 使用gemini-2.0-flash生成摘要，文本长度: 175
+2026-12-26 10:41:35,416 - INFO - 添加: [Bank of Thailand Holds Rates Steady as Scope for Easing Emerges]
+2026-12-26 10:41:35,496 - ERROR - 摘要生成失败: Error code: 404
+2026-12-26 10:41:35,497 - INFO - 使用gemini-2.0-flash生成摘要，文本长度: 158
+2026-12-26 10:41:35,497 - INFO - 添加: [Japan’s Takaichi Tees Up Record Budget to Tackle Living Costs, Boost Growth]
+2026-12-26 10:41:35,565 - ERROR - 摘要生成失败: Error code: 404
+2026-12-26 10:41:35,565 - INFO - 使用gemini-2.0-flash生成摘要，文本长度: 163
+2026-12-26 10:41:35,565 - INFO - 添加: [U.S. Consumer Mood Recovering From Tough 2026]
+2026-12-26 10:41:35,618 - ERROR - 摘要生成失败: Error code: 404
+2026-12-26 10:41:35,618 - INFO - 使用gemini-2.0-flash生成摘要，文本长度: 200
+2026-12-26 10:41:35,618 - INFO - 添加: [Consumer Sentiment Climbed in November]
+2026-12-26 10:41:35,696 - ERROR - 摘要生成失败: Error code: 404
+2026-12-26 10:41:35,696 - INFO - 使用gemini-2.0-flash生成摘要，文本长度: 144
+2026-12-26 10:41:35,696 - INFO - 添加: [Treasury, European Bond Yields Climb After U.S. PCE Data]
+2026-12-26 10:41:35,763 - ERROR - 摘要生成失败: Error code: 404
+2026-12-26 10:41:35,763 - INFO - 使用gemini-2.0-flash生成摘要，文本长度: 162
+2026-12-26 10:41:35,763 - INFO - 添加: [Watch WSJ Brussels Bureau Chief Dan Michaels explain how Trump’s trade policies have created a long-lasting economic rift between the U.S. and its allies]
+2026-12-26 10:41:35,763 - INFO - 跳过: [U.S. and India Sign Trade Deal, With Tariff Details Still Unclear]
+2026-12-26 10:41:35,763 - INFO - 添加条目: 10
+2026-12-26 10:41:35,777 - INFO - 完成: 2026-12-26 10:41:35.777899
