@@ -1,0 +1,240 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>The Verge</title>
+<link>https://www.theverge.com</link>
+
+<item>
+<title>Plaud says a hacker may have accessed your private recordings and conversations</title>
+<link>https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder</link>
+<guid>https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder</guid>
+<content:encoded><![CDATA[
+
+<figure>
+
+<img alt="An image of the Plaud Note Pro" src="https://platform.theverge.com/wp-content/uploads/sites/2/2025/08/plaud-note-pro.png?quality=90&#038;strip=all&#038;crop=0,0,100,100" />
+	<figcaption>
+		</figcaption>
+</figure>
+<p class="wp-block-paragraph">Has someone ever recorded you with a Plaud AI voice recorder? It's possible that a hacker now has a complete recording, transcription, and / or AI summary of things you said. Plaud <a href="https://web.plaud.ai/support-chat">just announced a data breach</a>, one where a hacker actually accessed the data. </p>
+<p class="wp-block-paragraph">Plaud is one of the most popular brands of standalone AI voice recorders and notetakers, one that may have recently crossed <a href="https://www.inc.com/aaron-mok/this-note-taking-startup-is-eyeing-560-million-in-sales-its-biggest-hurdle-is-a-social-taboo/91435180">half a billion dollars in total sales</a>. It sells <a href="https://www.theverge.com/tech/851393/plaud-notepin-s-desktop-app-ces">AI pins</a> and <a href="https://www.theverge.com/news/766335/plaud-ai-note-pro-launch-pricing-availability">credit-card-shaped recording devices</a>, as well as a <a href="https://www.theverge.com/ai-artificial-intelligence/985500/plaud-one-earbuds-ai-recorder-price-availability">new set of AI recording earbuds</a>, and says it has over 3 million users worldwide.</p>
+<p class="wp-block-paragraph">On December 15th, the company says it detected a "cybersecurity incident …</p>
+<p><a href="https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder">Read the full story at The Verge.</a></p>
+]]></content:encoded>
+<pubDate>2027-01-01T16:08:31-05:00</pubDate>
+<pubDate>2027-01-01T16:08:47-05:00</pubDate>
+</item>
+<item>
+<title>Google raises Pixel 11 prices by up to $350</title>
+<link>https://www.theverge.com/tech/1063999/google-pixel-11-price-hike</link>
+<guid>https://www.theverge.com/tech/1063999/google-pixel-11-price-hike</guid>
+<content:encoded><![CDATA[
+
+<figure>
+
+<img alt="A photo of the Pixel 11 Pro" src="https://platform.theverge.com/wp-content/uploads/sites/2/2026/08/Google-Pixel-11-Pro-review-photos-5.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100" />
+	<figcaption>
+		</figcaption>
+</figure>
+<p class="wp-block-paragraph">Google has raised prices across its Pixel 11 lineup, with the 512GB model going from $1,019 to $1,099, <a href="https://www.tomsguide.com/phones/google-pixel-phones/googles-celebrated-the-new-year-with-a-pixel-11-pro-price-hike-but-galaxy-s27-might-be-safe">as spotted earlier by <em>Tom's Guide</em></a> and <a href="https://www.droid-life.com/2027/01/01/google-adds-massive-price-increases-to-pixel-11-pro-series/"><em>Droid Life</em></a>. The price increases impact the Pixel 11 Pro models the most, as the price of the base Pixel 11 Pro with 256GB of storage has jumped from $1,099 to $1,199, while the 1TB version now costs $350 more, going from $1,449 to $1,799.</p>
+<p class="wp-block-paragraph">This marks yet another price increase in the wave of hikes <a href="https://www.theverge.com/tech/1049200/tech-expensive-price-hikes">across the tech industry over the past year</a>, as AI demands put a strain on the memory and storage markets. It also makes Google's Pixel 11 lineup even more expensive, as the <a href="https://www.theverge.com/gadgets/993005/smartphone-price-hikes-apple-iphone-18-pro">devices already launched at higher  …</a></p>
+<p><a href="https://www.theverge.com/tech/1063999/google-pixel-11-price-hike">Read the full story at The Verge.</a></p>
+]]></content:encoded>
+<pubDate>2027-01-01T13:03:32-05:00</pubDate>
+<pubDate>2027-01-01T13:03:32-05:00</pubDate>
+</item>
+<item>
+<title>Anthropic says it ‘unintentionally’ sent chat and location data to a third party</title>
+<link>https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift</link>
+<guid>https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift</guid>
+<content:encoded><![CDATA[
+
+<figure>
+
+<img alt="" src="https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/STK269_ANTHROPIC_2_A.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100" />
+	<figcaption>
+		</figcaption>
+</figure>
+<p class="wp-block-paragraph">Anthropic said it "unintentionally" sent Claude chat titles and location data to the third-party fraud prevention platform, Sift, for more than two years. In an <a href="https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider">update on Friday</a>, Anthropic wrote that "Sift doesn't need all this data, and we shouldn't have sent it," as reported earlier by <a href="https://www.axios.com/2027/01/01/anthropics-data-tracking-scandal-claude"><em>Axios</em></a> and <a href="https://www.businessinsider.com/anthropic-collected-sent-user-data-to-vendor-for-2-years-2026-12"><em>Business Insider</em></a>. Sift's website <a href="https://developers.sift.com/docs/curl/apis-overview/send-data">says it collects information</a> about how users interact with a platform.</p>
+<p class="wp-block-paragraph">The admission comes just days after Anthropic <a href="https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner">removed a "Umber Finch" module</a> from the Claude desktop app that gathered information about users' devices in the background. As reported by <em>Axios</em>, Anthropic recently removed a tool called "Glistening …</p>
+<p><a href="https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift">Read the full story at The Verge.</a></p>
+]]></content:encoded>
+<pubDate>2027-01-01T11:56:47-05:00</pubDate>
+<pubDate>2027-01-01T11:56:47-05:00</pubDate>
+</item>
+
+<item>
+<title>Bela Lugosi’s Dracula and Boris Karloff’s Frankenstein are now in the public domain</title>
+<link>https://www.theverge.com/policy/1063572/public-domain-2027-dracula-frankenstein</link>
+<guid>https://www.theverge.com/policy/1063572/public-domain-2027-dracula-frankenstein</guid>
+<content:encoded><![CDATA[
+<figure>
+
+<img alt="Bela Lugosi as Dracula in the 1931 film" src="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-517727286.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100" />
+	<figcaption>
+	Bela Lugosi as the titular vampire in the 1931 film Dracula. | Image: Getty Images	</figcaption>
+</figure>
+<p class="wp-block-paragraph">The new year marks a new beginning - not only for you and me, but also for the trove of copyrighted works entering the public domain. This year, several notable films, books, songs, and artworks from 1931, in addition to sound recordings from 1926, are free to reuse and repurpose in the US. 2027 is a big year for monsters, with the depictions of <a href="https://www.tcm.com/articles/33868/dracula-1931">Dracula</a>, <a href="https://www.tcm.com/articles/18617/frankenstein-1931">Frankenstein</a>, and <a href="https://www.tcm.com/articles/83119/dr-jekyll-and-mr-hyde-1932">Dr. Jekyll and Mr. Hyde</a> on the big screen entering the public domain.</p>
+<p class="wp-block-paragraph"><a href="https://cspd.law.duke.edu/publicdomainday/2027">Duke Law School's Center for the Study of the Public Domain</a> and <a href="https://copyrightlately.com/public-domain-2027/">copyright attorney Aaron Moss</a> have each shared lists of some of the most well-known works that are now free to use. Here are some of the mo …</p>
+<p><a href="https://www.theverge.com/policy/1063572/public-domain-2027-dracula-frankenstein">Read the full story at The Verge.</a></p>
+]]></content:encoded>
+<pubDate>2026-12-30T12:29:23-05:00</pubDate>
+</item>
+<item>
+<title>Meet the new tech laws of 2027</title>
+<link>https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027</link>
+<guid>https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027</guid>
+<content:encoded><![CDATA[
+<figure>
+
+<img alt="Digital photo collage of a statue of justice with too many arms." src="https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/STK470_AI_LAW_CVIRGINIA_D.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100" />
+	<figcaption>
+		</figcaption>
+</figure>
+<p class="has-drop-cap wp-block-paragraph">As of today, AI and social media users in many states are living under new rules meant to limit online mental health hazards, rising energy costs, undisclosed AI deepfakes, and more. The laws include bans on algorithmic social media feeds for kids, demands for transparency for frontier AI model companies, and restrictions on how AI chatbots can interact with kids. New York's new social media rules for algorithmic feeds kick in on January 25th, but the rest of those on this list took effect January 1st. The rules change how the internet works in some states - and across the nation, they'll provide data points for evaluating their effects.</p>
+<h2 class="wp-block-heading">Ca …</h2>
+<p><a href="https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027">Read the full story at The Verge.</a></p>
+]]></content:encoded>
+<pubDate>2026-12-23T17:19:03-05:00</pubDate>
+</item>
+<item>
+<title>What to expect at CES 2027</title>
+<link>https://www.theverge.com/tech/1063871/ces-2027-what-to-expect</link>
+<guid>https://www.theverge.com/tech/1063871/ces-2027-what-to-expect</guid>
+<content:encoded><![CDATA[
+<figure>
+
+<img alt="Graphic illustration featuring a variety of tech products around the CES logo." src="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268918_CES_2027_art_SHaddad.png?quality=90&#038;strip=all&#038;crop=0,0,100,100" />
+	<figcaption>
+		</figcaption>
+</figure>
+<p class="has-text-align-none wp-block-paragraph">The biggest tech show of the year gets rolling next week, bringing the main players in the industry to Las Vegas. We'll be on-site to catch the best product demos, the most unique new gadgets, and the most confounding flops. It's the best place you can be to preview the technology these companies (mostly) hope to launch in 2027.</p>
+<p class="wp-block-paragraph">At the top of our watch list: laptops, TVs, smart home gadgets, wearables, and the huge push for health tech this year. AI gadgets almost certainly will be back in force - hopefully with ideas beyond "always listening to you" this time around. We're also expecting robots, again. Many more robots.</p>
+<p class="has-text-align-none wp-block-paragraph">CES 2027's first e …</p>
+<p><a href="https://www.theverge.com/tech/1063871/ces-2027-what-to-expect">Read the full story at The Verge.</a></p>
+]]></content:encoded>
+<pubDate>2027-01-01T08:25:37-05:00</pubDate>
+</item>
+<item>
+<title>What made California storms bad enough to postpone the Rose Parade</title>
+<link>https://www.theverge.com/news/1063877/california-storms-el-nino-rose-parade-new-year</link>
+<guid>https://www.theverge.com/news/1063877/california-storms-el-nino-rose-parade-new-year</guid>
+<content:encoded><![CDATA[
+<figure>
+
+<img alt="Cars driving on a highway in rain." src="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2311456333.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100" />
+	<figcaption>
+	Traffic moves along the 405 Freeway during a downpour of rain in Los Angeles, on December 30, 2026. | <em>Photo: Getty Images</em>	</figcaption>
+</figure>
+<p class="wp-block-paragraph">California is reeling from unrelenting rain with a series of storms battering the state through New Years' Day. With the National Weather Service (NWS) <a href="https://www.wpc.ncep.noaa.gov/discussions/hpcdiscussions.php?disc=pmdspd">forecasting</a> "extreme rainfall amounts potentially bring[ing] life-threathening flash flooding for coastal southern California," officials have postponed the annual Rose Parade, which has taken place nearly every January 1st in Pasadena since 1890.</p>
+<p class="wp-block-paragraph">"We have determined that hosting the parade that day is not a safe or viable option," Rose Parade organizers <a href="https://tournamentofroses.com/weather-updates/">determined</a> on Wednesday.</p>
+<p class="wp-block-paragraph">The storm system has been <a href="https://www.bloomberg.com/news/articles/2026-12-31/el-nino-storms-batter-california-upending-new-year-s-plans">supercharged</a> by a <a href="https://wmo.int/media/press-release/record-breaking-el-nino-set-continue-until-least-march-2027">record-breaking El Ni&ntilde;o event</a>, which - along with climate change - ha …</p>
+<p><a href="https://www.theverge.com/news/1063877/california-storms-el-nino-rose-parade-new-year">Read the full story at The Verge.</a></p>
+]]></content:encoded>
+<pubDate>2026-12-31T14:24:54-05:00</pubDate>
+</item>
+<item>
+<title>2026: a year in art on The Verge</title>
+<link>https://www.theverge.com/tech/1063368/art-2026-best</link>
+<guid>https://www.theverge.com/tech/1063368/art-2026-best</guid>
+<content:encoded><![CDATA[
+<figure>
+
+<img alt="" src="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/ART.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100" />
+	<figcaption>
+		</figcaption>
+</figure>
+<p class="wp-block-paragraph">2026 has been the year of the great data center backlash, the 50th anniversary of Apple, pervert glasses, Mayor Mamdani, and seemingly new AI shake-ups and nonsense every day. We collaborated across <em>The Verge</em> to create a 3D-printed Gadsden snake for a story about 3D-printed guns, and we ate and enjoyed a delicious Trump phone photo cake. We sent photographer Jack Califano deep into Minneapolis to cover the ICE siege of the Twin Cities, dove deep into the data around the environmental fallout of widespread GPU usage, and solicited your help to rank the original iPhone as the best Apple product of all time. Here are our art team's favorite vis …</p>
+<p><a href="https://www.theverge.com/tech/1063368/art-2026-best">Read the full story at The Verge.</a></p>
+]]></content:encoded>
+<pubDate>2026-12-30T11:18:28-05:00</pubDate>
+</item>
+<item>
+<title>2026’s biggest power play</title>
+<link>https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids</link>
+<guid>https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids</guid>
+<content:encoded><![CDATA[
+<figure>
+
+<img alt="" src="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/POWER-DATA.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100" />
+	<figcaption>
+		</figcaption>
+</figure>
+<p class="has-drop-cap wp-block-paragraph">At the start of the year, Meta's new AI data center in rural Louisiana was expected to consume <a href="https://blog.ucs.org/paul-arbaje/whats-next-after-louisianas-gas-plant-approval-for-meta-data-center/">triple the amount of electricity</a> annually that the City of New Orleans uses. Local utility Entergy intended to build three new gas plants to meet the energy demands of the $27 billion project. These plans were more than enough to trigger fears about how additional demand might raise electricity bills, on top of construction interrupting the quiet lives of families who had lived and farmed there for generations.</p>
+<p class="wp-block-paragraph">"We're very nervous," one nearby resident <a href="https://www.theverge.com/science/876555/meta-data-center-winter-power-outages-storm-ice">told <em>The Verge</em> in February</a>. "We can't imagine the changes that are coming."</p>
+<p class="wp-block-paragraph">They spoke too soon …</p>
+<p><a href="https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids">Read the full story at The Verge.</a></p>
+]]></content:encoded>
+<pubDate>2026-12-28T10:41:27-05:00</pubDate>
+</item>
+<item>
+<title>Mercedes-AMG GT 55 sounds like a V8, shifts like a supercar, and burns zero gas</title>
+<link>https://www.theverge.com/transportation/1062000/mercedes-amg-gt-55-sounds-like-a-v8-shifts-like-a-supercar-and-burns-zero-gas</link>
+<guid>https://www.theverge.com/transportation/1062000/mercedes-amg-gt-55-sounds-like-a-v8-shifts-like-a-supercar-and-burns-zero-gas</guid>
+<content:encoded><![CDATA[
+<figure>
+
+<img alt="Front quarter view of the Mercedes-AMG GT 55." src="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/mercedes-amg-gt-63-4-door-coupe-manufaktur-sunny-lime-magno-european-model-shown-22.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100" />
+	<figcaption>
+		</figcaption>
+</figure>
+<p class="wp-block-paragraph">At Formula 1's Circuit of the Americas track in Austin, Texas, the <a href="https://www.theverge.com/news/934037/mercedes-amg-gt-four-door-coupe-ev-specs">2027 Mercedes-AMG GT 55 4-Door Coupe</a> throbs with the unmistakable menace of AMG's famous 4.0-liter V8.</p>
+<p class="wp-block-paragraph">Dialed into its rear-wheel-drive Drift Mode, the Mercedes launches from a start line, laying down stripes of spent rubber like it's auditioning for a role in <em>Grand Theft Auto VI</em>. Tossed rudely into a corner, a throttle squeeze sends the Benz into a sideways slide, smoke pouring from its rear tires, the animal howl of a V8 resounding across the track.</p>
+<p class="wp-block-paragraph">Moving from a handling course to the sprawling F1 circuit, I paddle through gearshifts, watching a digital tachometer ascend …</p>
+<p><a href="https://www.theverge.com/transportation/1062000/mercedes-amg-gt-55-sounds-like-a-v8-shifts-like-a-supercar-and-burns-zero-gas">Read the full story at The Verge.</a></p>
+]]></content:encoded>
+<pubDate>2026-12-28T19:55:27-05:00</pubDate>
+</item>
+<item>
+<title>The EPA won’t pull the plug on its online archive just yet</title>
+<link>https://www.theverge.com/policy/1063798/epa-web-archive-delay</link>
+<guid>https://www.theverge.com/policy/1063798/epa-web-archive-delay</guid>
+<content:encoded><![CDATA[
+<figure>
+
+<img alt="The EPA logo is seen on glass." src="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2199767715.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100" />
+	<figcaption>
+	The seal of the Environmental Protection Agency (EPA) outside the agencys headquarters in Washington, DC, US, on Tuesday, Feb. 18, 2025. | <em>Photo: Getty Images</em>	</figcaption>
+</figure>
+<p class="wp-block-paragraph">After initially setting a December 31st deadline to shutter its searchable web <a href="https://archive.epa.gov/">archive</a> , the Environmental Protection Agency (EPA) now says it's going to keep the repository of tens of thousands of historical records alive for now.</p>
+<p class="wp-block-paragraph"><a href="https://www.theverge.com/policy/1055987/epa-archive-deadline-protest-letters">Dozens of health and environmental groups opposed plans to retire the archive</a>, which scientists and advocates rely on to track down the EPA's history of research and policies going back to the 1990s. As the Trump administration has worked to <a href="https://policyintegrity.org/tracking-regulatory-rollbacks">roll back environmental protections</a>, it has also attempted to <a href="https://www.theverge.com/science/757084/data-purge-climate-change-environmental-justice-trump">take down information from federal websites about climate change and public health disparities stemming from ind …</a></p>
+<p><a href="https://www.theverge.com/policy/1063798/epa-web-archive-delay">Read the full story at The Verge.</a></p>
+]]></content:encoded>
+<pubDate>2026-12-30T17:59:07-05:00</pubDate>
+</item>
+<item>
+<title>Trump signs ban on prediction market gambling involving war and death</title>
+<link>https://www.theverge.com/news/1063637/death-bets-prediction-market-law</link>
+<guid>https://www.theverge.com/news/1063637/death-bets-prediction-market-law</guid>
+<content:encoded><![CDATA[
+<figure>
+
+<img alt="Slot machine symbols in front of a graphic background." src="https://platform.theverge.com/wp-content/uploads/sites/2/2026/02/STKS527_PREDICTION_MARKETS_CVIRGINIA3_A.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100" />
+	<figcaption>
+		</figcaption>
+</figure>
+<p class="wp-block-paragraph">On Tuesday night, the White House announced that the president <a href="https://x.com/RapidResponse47/status/2138076408723214419">has signed new legislation</a> widening the bans on what contracts Commodity Futures Trading Commission (CFTC)-registered prediction markets like Kalshi and Polymarket can offer. The CFTC had the power to block wagers on activities determined to be against the public interest, but backers have said the <a href="https://www.congress.gov/bill/119th-congress/senate-bill/4035/cosponsors">Death Bets Act (S.4035)</a> codifies these specific restrictions and adds new language that widens the restriction to cover any contract that "at the time of listing, is reasonably expected to resolve principally based on a death of an individual."</p>
+<p class="wp-block-paragraph">The move comes just weeks after a soldie …</p>
+<p><a href="https://www.theverge.com/news/1063637/death-bets-prediction-market-law">Read the full story at The Verge.</a></p>
+]]></content:encoded>
+<pubDate>2026-12-30T13:25:25-05:00</pubDate>
+</item>
+<item>
+<title>Snapchat will add a 90-minute time limit for teens as part of child safety settlement</title>
+<link>https://www.theverge.com/tech/1063552/snapchat-child-safety-lawsuit-settlement</link>
+<guid>https://www.theverge.com/tech/1063552/snapchat-child-safety-lawsuit-settlement</guid>
+<content:encoded><![CDATA[
+<figure>
+
+<img alt="An illustration of Snap Inc.’s logo." src="https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/acastro_STK466_01.jpg.webp?quality=90&#038;strip=all&#038;crop=0,0,100,100" />
+	<figcaption>
+		</figcaption>
+</figure>
+<p class="wp-block-paragraph">Snapchat has agreed to implement a 90-minute daily time limit for teens, nighttime restrictions, and new controls over its algorithmic feed as part of the child safety settlement it reached with states across the US. In <a href="https://newsroom.snap.com/snap-attorneys-general-new-protections-for-teens-on-snapchat">an announcement on Wednesday</a>, Snapchat says it will pay $350 million to the 39 states and territories that are participating in the nationwide lawsuit, but notes that it could reach $500 million if more states join the agreement.</p>
+<p class="wp-block-paragraph">The lawsuit accuses Snapchat and other social media platforms, including Meta's Facebook and Instagram, Google's YouTube, and TikTok, of making their platforms "addictive" to kids by design. Meta <a href="https://www.theverge.com/policy/985032/meta-state-ag-kids-online-safety-settlement">ag …</a></p>
+<p><a href="https://www.theverge.com/tech/1063552/snapchat-child-safety-lawsuit-settlement">Read the full story at The Verge.</a></p>
+]]></content:encoded>
+<pubDate>2026-12-30T12:04:09-05:00</pubDate>
+</item>
+</channel>
+</rss>

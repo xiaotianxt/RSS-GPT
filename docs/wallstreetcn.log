@@ -1,0 +1,36 @@
+2027-01-02 17:38:06,271 - INFO - ------------------------------------------------------
+2027-01-02 17:38:06,271 - INFO - 开始: 2027-01-02 17:38:06.271492
+2027-01-02 17:38:06,271 - INFO - 现有条目: 20
+2027-01-02 17:38:06,598 - ERROR - 摘要生成失败: Error code: 404
+2027-01-02 17:38:06,598 - INFO - 使用gemini-2.0-flash生成摘要，文本长度: 117
+2027-01-02 17:38:06,598 - INFO - 添加: [The city of Naples is contending with a problem that is spreading across Florida—an influx of wealthy people, many of them older, who drive up prices, and an exodus of working-age people]
+2027-01-02 17:38:06,684 - ERROR - 摘要生成失败: Error code: 404
+2027-01-02 17:38:06,684 - INFO - 使用gemini-2.0-flash生成摘要，文本长度: 141
+2027-01-02 17:38:06,684 - INFO - 添加: [The Fed wrapped up its final policy meeting of the year this month with officials firmly focused on stubborn inflation and committed to raising rates further to bring it under control, the minutes say]
+2027-01-02 17:38:06,766 - ERROR - 摘要生成失败: Error code: 404
+2027-01-02 17:38:06,766 - INFO - 使用gemini-2.0-flash生成摘要，文本长度: 221
+2027-01-02 17:38:06,766 - INFO - 添加: [BOJ Governor Sees AI as Key Factor in Policymaking]
+2027-01-02 17:38:06,842 - ERROR - 摘要生成失败: Error code: 404
+2027-01-02 17:38:06,842 - INFO - 使用gemini-2.0-flash生成摘要，文本长度: 192
+2027-01-02 17:38:06,842 - INFO - 添加: [Bank of Canada Officials Opted for Rate Boost Over Hold, Minutes Say]
+2027-01-02 17:38:06,925 - ERROR - 摘要生成失败: Error code: 404
+2027-01-02 17:38:06,925 - INFO - 使用gemini-2.0-flash生成摘要，文本长度: 78
+2027-01-02 17:38:06,925 - INFO - 添加: [Overall inflation eased last month, but underlying inflation hit a three-year high, underscoring how far the Federal Reserve remains from meeting its 2% goal]
+2027-01-02 17:38:07,010 - ERROR - 摘要生成失败: Error code: 404
+2027-01-02 17:38:07,011 - INFO - 使用gemini-2.0-flash生成摘要，文本长度: 163
+2027-01-02 17:38:07,011 - INFO - 添加: [U.S. Consumer Mood Recovering From Tough 2026]
+2027-01-02 17:38:07,084 - ERROR - 摘要生成失败: Error code: 404
+2027-01-02 17:38:07,084 - INFO - 使用gemini-2.0-flash生成摘要，文本长度: 130
+2027-01-02 17:38:07,084 - INFO - 添加: [U.K. Consumer Confidence Stalls Amid Holiday Season]
+2027-01-02 17:38:07,159 - ERROR - 摘要生成失败: Error code: 404
+2027-01-02 17:38:07,159 - INFO - 使用gemini-2.0-flash生成摘要，文本长度: 146
+2027-01-02 17:38:07,159 - INFO - 添加: [U.S. Consumer Mood Continuing to Climb in December]
+2027-01-02 17:38:07,232 - ERROR - 摘要生成失败: Error code: 404
+2027-01-02 17:38:07,232 - INFO - 使用gemini-2.0-flash生成摘要，文本长度: 162
+2027-01-02 17:38:07,232 - INFO - 添加: [Watch WSJ Brussels Bureau Chief Dan Michaels explain how Trump’s trade policies have created a long-lasting economic rift between the U.S. and its allies]
+2027-01-02 17:38:07,301 - ERROR - 摘要生成失败: Error code: 404
+2027-01-02 17:38:07,301 - INFO - 使用gemini-2.0-flash生成摘要，文本长度: 150
+2027-01-02 17:38:07,301 - INFO - 添加: [U.S. and India Sign Trade Deal, With Tariff Details Still Unclear]
+2027-01-02 17:38:07,301 - INFO - 跳过: [German Exports Decline as Industrial Momentum Shows Signs of Slowing]
+2027-01-02 17:38:07,301 - INFO - 添加条目: 10
+2027-01-02 17:38:07,308 - INFO - 完成: 2027-01-02 17:38:07.308332
